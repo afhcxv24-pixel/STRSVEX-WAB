@@ -1206,5 +1206,5 @@ if __name__ == "__main__":
     load_accounts_from_file("accs.txt")
     threading.Thread(target=start_all_accounts, daemon=True).start()
     start_all_bots_from_db()
-    port = int(os.environ.get("SERVER_PORT", 8008))
+    port = int(os.environ.get("PORT", 8008))
     app.run(host="0.0.0.0", port=port, debug=False)
